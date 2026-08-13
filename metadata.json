@@ -1,0 +1,6 @@
+{
+  "name": "Uproll",
+  "description": "Onboarding, OTP confirmation code verification, and mobile app interface for Uproll.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
